@@ -1,0 +1,9 @@
+Copyright (c) 2026 Amir Shayegh / Storybloq
+
+This repository hosts the official binary releases of the Storybloq Mac app.
+The application source is not included in this repository. The binaries are
+free to download and use; the application source is closed.
+
+For the open-source CLI, MCP server, and review lenses, see:
+- https://github.com/Storybloq/storybloq
+- https://github.com/Storybloq/lenses
